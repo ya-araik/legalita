@@ -1,0 +1,24 @@
+{
+  "capturedAt": "2026-07-15T10:14:31Z",
+  "sourceBase": "https://legalita.ru/images/",
+  "totalFiles": 16,
+  "totalBytes": 975252,
+  "files": [
+    {"name":"tild3135-6439-4634-a234-343839613837__logo-crop-u138.png","bytes":2101,"dimensions":"63x57","sha256":"2ccd5cc227c7e3e603f858a52ec3f731f86eaba2d85e8b2ad31eea6fe7953165","role":"dark favicon duplicate"},
+    {"name":"tild3231-3237-4738-b365-663036336431__-__empty__logo-crop-u138.png","bytes":108,"dimensions":"63x57","sha256":"55b98b2e8e95829e82bf90824fd5afed02ef13a9a3779cb68a8083d55bac54be","role":"Tilda empty placeholder; archived, not displayed"},
+    {"name":"tild3231-3237-4738-b365-663036336431__logo-crop-u138.png","bytes":2101,"dimensions":"63x57","sha256":"2ccd5cc227c7e3e603f858a52ec3f731f86eaba2d85e8b2ad31eea6fe7953165","role":"logo duplicate"},
+    {"name":"tild3538-6531-4864-a335-643836643165__logo-crop-u138.png","bytes":2101,"dimensions":"63x57","sha256":"2ccd5cc227c7e3e603f858a52ec3f731f86eaba2d85e8b2ad31eea6fe7953165","role":"apple touch icon"},
+    {"name":"tild3735-3235-4362-b331-303031363832__black-and-white-arch.jpg","bytes":253598,"dimensions":"1680x1124","sha256":"6cceaa58ac6f27f7cfd8936bee24388b6e9bb99bb77f945503e1dd32b0f18be1","role":"decorative architecture"},
+    {"name":"tild3739-3465-4366-b931-373634353239__tsagik_1.png","bytes":180550,"dimensions":"341x530","sha256":"ba9ea0f3440f6def0f5f8d9aac6e28642ce699b0336ec6630a99e3e413c7a073","role":"portrait of company director"},
+    {"name":"tild3862-3731-4334-b763-666462306337__logo-crop-u138.png","bytes":2101,"dimensions":"63x57","sha256":"2ccd5cc227c7e3e603f858a52ec3f731f86eaba2d85e8b2ad31eea6fe7953165","role":"logo duplicate"},
+    {"name":"tild3966-6536-4330-a130-613237323033__tsagik_.png","bytes":152111,"dimensions":"291x492","sha256":"d90198014a7715d457f064379fd733049f19f1dc64be9725397f8cbae9eabfd9","role":"alternate portrait of company director"},
+    {"name":"tild6162-3735-4635-b934-356365306434__slider.jpg","bytes":330235,"dimensions":"1680x942","sha256":"9b5c5fafb3d98bd6fe271641e427cf5a47f34d50937cfa64601380cdf0dade7d","role":"hero architecture"},
+    {"name":"tild6264-3462-4466-b430-323463643332__logo-crop-u138.png","bytes":2101,"dimensions":"63x57","sha256":"2ccd5cc227c7e3e603f858a52ec3f731f86eaba2d85e8b2ad31eea6fe7953165","role":"header logo"},
+    {"name":"tild6265-3836-4565-b636-613266396564__logo-crop-u138.png","bytes":2101,"dimensions":"63x57","sha256":"2ccd5cc227c7e3e603f858a52ec3f731f86eaba2d85e8b2ad31eea6fe7953165","role":"light favicon"},
+    {"name":"tild6266-3233-4365-b564-623831393261__logo-crop-u138.png","bytes":2101,"dimensions":"63x57","sha256":"2ccd5cc227c7e3e603f858a52ec3f731f86eaba2d85e8b2ad31eea6fe7953165","role":"legacy Open Graph image"},
+    {"name":"tild6566-3036-4566-b664-643730346162__tsagik___.png","bytes":37842,"dimensions":"232x170","sha256":"b92ac60ef17229e1369f03c4b04d1fbabef607f383d79d548140efb86feb002a","role":"small alternate portrait"},
+    {"name":"tild6635-3463-4366-b165-383436356539__-__resizeb__20x__1649232810_12-vsegda.png","bytes":624,"dimensions":"20x20","sha256":"2cf686d561ba48186ced4ce3ef46399f953bdadef45858466fa4a23b9f1cd1d5","role":"Tilda lazy-load derivative; archived"},
+    {"name":"tild6635-3463-4366-b165-383436356539__1649232810_12-vsegda.png","bytes":4658,"dimensions":"1842x1859","sha256":"c24540fe86b4e40684506cba90ef4b191a959ecf1894d5f8fe148209c006bb7f","role":"anonymous review avatar"},
+    {"name":"tildacopy.png","bytes":819,"dimensions":"60x60","sha256":"feaa79fd393600ae251d35df414fc9c5633674b6104a52cdfdfe1b449f2aa15a","role":"Tilda badge; archived, not displayed"}
+  ]
+}

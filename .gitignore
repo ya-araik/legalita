@@ -1,0 +1,11 @@
+node_modules
+.next
+coverage
+.env
+.env.local
+data
+*.db
+*.db-shm
+*.db-wal
+npm-debug.log*
+.DS_Store

@@ -1,0 +1,32 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: legalita:local
+    restart: unless-stopped
+    ports:
+      - "3010:3000"
+    environment:
+      SITE_URL: https://legalita.ru
+      SITE_ENV: ${SITE_ENV:-staging}
+      SQLITE_PATH: /app/data/legalita.db
+      RATE_LIMIT_SECRET: ${RATE_LIMIT_SECRET:-development-only-rate-limit-secret-change-me}
+      LEGAL_OPERATOR_NAME: ${LEGAL_OPERATOR_NAME:-}
+      LEGAL_OPERATOR_REGISTRATION: ${LEGAL_OPERATOR_REGISTRATION:-}
+      PRIVACY_CONTACT: ${PRIVACY_CONTACT:-legalita@yandex.ru}
+      YANDEX_METRIKA_ID: ${YANDEX_METRIKA_ID:-}
+      GOOGLE_TAG_ID: ${GOOGLE_TAG_ID:-}
+      STAGING_AUTH_USER: ${STAGING_AUTH_USER:-}
+      STAGING_AUTH_PASSWORD: ${STAGING_AUTH_PASSWORD:-}
+    volumes:
+      - legalita_data:/app/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
+
+volumes:
+  legalita_data:
